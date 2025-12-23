@@ -1,16 +1,67 @@
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
+# Django
 *.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
 
+# Virtual env
+.env
+.venv
+env/
 venv/
-.venv/
+ENV/
+env.bak/
+venv.bak/
 
+# IDE / editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Python
+*.py[cod]
+*$py.class
+
+# Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter
 .ipynb_checkpoints/
 
-.idea/
-*.iml
+# mypy
+.mypy_cache/
 
-.DS_Store
-Thumbs.db
+# Local settings
+local_settings.py
