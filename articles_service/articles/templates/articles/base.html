@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Статьи{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'articles/style.css' %}">
+    <style>body { background: pink !important; }</style>
+
+</head>
+
+<body>
+<header>
+    <div class="container">
+        <h1>Блог статей</h1>
+        <a class="btn btn-primary" href="{% url 'article_create' %}">Новая статья</a>
+    </div>
+</header>
+
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+</body>
+<footer>
+    <div class="container footer-inner">
+        <p class="footer-text">это сделала Злата! Красиво?</p>
+
+        <div class="footer-buttons">
+            <button class="btn btn-footer" id="btn-yes">да</button>
+            <button class="btn btn-footer" id="btn-no">нет</button>
+        </div>
+
+        <p id="footer-message" class="footer-message"></p>
+    </div>
+
+    <script>
+      const btnYes = document.getElementById('btn-yes');
+      const btnNo = document.getElementById('btn-no');
+      const msg = document.getElementById('footer-message');
+
+      btnYes.addEventListener('click', () => {
+        msg.textContent = 'ура! я старалась! 😋😻';
+      });
+
+      btnNo.addEventListener('click', () => {
+        msg.textContent = 'жалко 😞💔';
+      });
+    </script>
+</footer>
+
+
+</html>

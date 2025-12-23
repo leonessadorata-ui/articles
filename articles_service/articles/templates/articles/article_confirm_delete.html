@@ -1,0 +1,14 @@
+{% extends 'articles/base.html' %}
+
+{% block title %}Удалить статью{% endblock %}
+
+{% block content %}
+  <h2>Удалить статью</h2>
+  <p>Точно удалить статью «{{ article.title }}»?</p>
+
+  <form method="post">
+      {% csrf_token %}
+      <button class="btn btn-primary" type="submit">Да, удалить</button>
+      <a class="btn" href="{% url 'article_edit' article.id %}">Отмена</a>
+  </form>
+{% endblock %}
